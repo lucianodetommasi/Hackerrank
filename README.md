@@ -1,4 +1,4 @@
-# Hackerrank N-Puzzle
+# HackerRank N-Puzzle
 
 N-Puzzle Solver Using A* Algorithm
 This project is a Python implementation of an N-Puzzle solver using the A* search algorithm with Manhattan distance as the heuristic.
